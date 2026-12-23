@@ -3,7 +3,7 @@ import random
 import string
 
 
-DATABASE = 'db.sqlite'
+DATABASE = 'data/db.sqlite'
 
 
 def init_db():

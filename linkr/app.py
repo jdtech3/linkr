@@ -1,5 +1,5 @@
 from flask import Flask, redirect, abort, render_template, request
-import db
+import linkr.db as db
 
 app = Flask(__name__)
 

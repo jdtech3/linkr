@@ -1,0 +1,15 @@
+[Unit]
+Description=Linkr, a simple link shortener
+After=network.target
+
+[Service]
+User=jdtech
+Group=www-data
+RuntimeDirectory=linkr
+RuntimeDirectoryMode=0750
+WorkingDirectory=/home/jdtech/linkr
+ExecStart=/home/jdtech/linkr/bin/start.sh
+KillSignal=SIGQUIT
+
+[Install]
+WantedBy=multi-user.target
